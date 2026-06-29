@@ -3,5 +3,7 @@ A secure ATM simulation application built with C# and SQLite. Features include s
 
 # Project Context
 • Academic Background: Developed as a practical project for the Internet Protocols course at the University of Hail.  
+
 • Skill Application: Successfully applied core networking and protocol concepts to build a secure, database-driven desktop application.  
+
 • Internship Experience: This project aligns with my professional development during my 6-month internship at King Khalid Hospital, where I gained hands-on experience in software engineering and system management.
